@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkvxvrik467jf"]
+
+[ext_resource type="MeshLibrary" uid="uid://dd8x2612eai5c" path="res://dungeon_tiles.tres" id="1_dxppu"]
+
+[node name="Node3D" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.2679739)
+
+[node name="GridMap" type="GridMap" parent="."]
+mesh_library = ExtResource("1_dxppu")
+data = {
+"cells": PackedInt32Array(4, 4, 1, 3, 3, 0, 2, 3, 0, 2, 4, 1, 3, 4, 1, 1, 4, 1, 0, 4, 1, 0, 3, 1, 0, 2, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 2, 0, 1, 3, 0, 1, 4, 0, 1, 4, 1, 1, 4, 2, 1, 4, 3, 1, 3, 2, 0, 3, 1, 0, 2, 1, 0, 2, 2, 0, 1, 3, 0, 1, 2, 0, 1, 1, 0, 65540, 4, 1, 65540, 3, 1, 65540, 2, 1, 65540, 1, 1, 65540, 0, 1, 65539, 4, 1, 65538, 4, 1, 65537, 4, 1, 65536, 4, 1, 65536, 3, 1, 65536, 2, 1, 65536, 1, 1, 65536, 0, 1, 65537, 0, 1, 65538, 0, 1, 65539, 0, 1)
+}
+metadata/_editor_floor_ = Vector3(0, 1, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.70710677, 0.49999997, -0.49999997, 0, 0.70710677, 0.70710677, 0.70710677, -0.49999997, 0.49999997, 0, 0, 0)
+shadow_enabled = true
+shadow_opacity = 0.6
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5832305, 6.0357895, 11.88234)

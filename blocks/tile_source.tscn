@@ -1,0 +1,39 @@
+[gd_scene load_steps=7 format=3 uid="uid://dm5rpv2yxo5qx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_4ehux"]
+size = Vector3(2, 0.5, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vo382"]
+albedo_color = Color(0.3764706, 0.27450982, 0.05882353, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tkhfs"]
+size = Vector3(2, 0.5, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ldm5g"]
+size = Vector3(2, 2, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ra7o"]
+albedo_color = Color(0.2901961, 0.3647059, 0.13725491, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tv81n"]
+size = Vector3(2, 2, 2)
+
+[node name="TileSource" type="Node3D"]
+
+[node name="FloorBlock" type="StaticBody3D" parent="."]
+
+[node name="BoxMesh" type="MeshInstance3D" parent="FloorBlock"]
+mesh = SubResource("BoxMesh_4ehux")
+surface_material_override/0 = SubResource("StandardMaterial3D_vo382")
+
+[node name="BoxShape3d" type="CollisionShape3D" parent="FloorBlock"]
+shape = SubResource("BoxShape3D_tkhfs")
+
+[node name="WallBlock" type="StaticBody3D" parent="."]
+
+[node name="BoxMeshWall" type="MeshInstance3D" parent="WallBlock"]
+mesh = SubResource("BoxMesh_ldm5g")
+surface_material_override/0 = SubResource("StandardMaterial3D_7ra7o")
+
+[node name="BoxShape3dWall" type="CollisionShape3D" parent="WallBlock"]
+shape = SubResource("BoxShape3D_tv81n")
